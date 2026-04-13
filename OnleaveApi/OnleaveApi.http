@@ -1,0 +1,6 @@
+@OnleaveApi_HostAddress = http://localhost:5216
+
+GET {{OnleaveApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
